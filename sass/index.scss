@@ -1,0 +1,28 @@
+@import 'nav';
+@import 'header';
+@import 'button';
+@import 'section';
+@import 'main';
+@import 'footer';
+body{
+    width: 100%;
+ font-family: Nunito;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+font-weight: 500;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #000000;
+
+}
+a:hover{ 
+color:  #00000080;
+
+}
